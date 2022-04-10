@@ -11,67 +11,65 @@ DevOps
 LINUX
 ===============
 
-What is Linux?
-Name the person who developed Linux.
-What is BASH?
-Name the file that is used to automatically mount file systems?
-Explain top Command ?
-What is a Zombie Process?
-What is INODE and Process Id?
-Name the first process that is started by the kernel in Linux and what is its process id?
-Why /etc/resolv.conf and /etc/hosts files are used?
-What is SSH? How we can connect to a remote server via SSH.
-Difference between Soft and Hard links?
-Which command is used to check the size of file or directory?
-Which command is used to count the number of characters in a file?
-VIM Editor Modes?
-Which of the following vi commands is generally used to delete the current line?
-What is the pwd command?
-Name some Filtering Commands?
-Name the directory that contains configuration files in Linux.
-Maximum size (in bytes) of the filename in Linux can be?
-What should be the first line of shell script?
-what is the command to list running processes in Linux?
-Tell me some commands with their usecase?
-===================
+* What is Linux?
+* Name the person who developed Linux.
+* What is BASH?
+* Name the file that is used to automatically mount file systems?
+* Explain top Command ?
+* What is a Zombie Process?
+* What is INODE and Process Id?
+* Name the first process that is started by the kernel in Linux and what is its process id?
+* Why /etc/resolv.conf and /etc/hosts files are used?
+* What is SSH? How we can connect to a remote server via SSH.
+* Difference between Soft and Hard links?
+* Which command is used to check the size of file or directory?
+* Which command is used to count the number of characters in a file?
+* VIM Editor Modes?
+* Which of the following vi commands is generally used to delete the current line?
+* What is the pwd command?
+* Name some Filtering Commands?
+* Name the directory that contains configuration files in Linux.
+* Maximum size (in bytes) of the filename in Linux can be?
+* What should be the first line of shell script?
+* what is the command to list running processes in Linux?
+* Tell me some commands with their use-case?
+
 AWS:
 ===================
-What is AWS?
-What is IAM?
-What is S3?
-What is RDS?
-What is EC2?
-What is VPC?
-What is cLOUDWATCH?
-What is EC2 AutoScaling?
-What is CLOUD FRONT?
-What is AMI?
-Name some Security Services in AWS?
-Types of Loadbalancers?
-Difference between Classic & application Loadbalancer
-What is EFS ?
-Difference between EBS & EFS
-s3 lifecycle policy?
-static website hosting using s3
-Describe your project architecture ?
-What is private subnet and public subnet?
-what is NAT gateway ? 
-can we mount s3 on ec2 instance?
-what are routing policy in rout53?
-What is Security SecurityGroup group 
-What is the Port Number of NFS?
 
+* What is AWS?
+* What is IAM?
+* What is S3?
+* What is RDS?
+* What is EC2?
+* What is VPC?
+* What is cLOUDWATCH?
+* What is EC2 AutoScaling?
+* What is CLOUD FRONT?
+* What is AMI?
+* Name some Security Services in AWS?
+* Types of Loadbalancers?
+* Difference between Classic & application Loadbalancer
+* What is EFS ?
+* Difference between EBS & EFS
+* s3 lifecycle policy?
+* static website hosting using s3
+* Describe your project architecture ?
+* What is private subnet and public subnet?
+* what is NAT gateway ? 
+* can we mount s3 on ec2 instance?
+* what are routing policy in rout53?
+* What is Security SecurityGroup group 
+* What is the Port Number of NFS?
 
-==================== 
-GIT:
+GIT
 ====================
-Difference between GIT merge and Rebase
-Difference between Git pull and fetch
-What is Git config 
-Difference between Git clone and Git Mirror
-Command to push the commited code to git repo
+* Difference between GIT merge and Rebase
+* Difference between Git pull and fetch
+* What is Git config 
+* Difference between Git clone and Git Mirror
+* Command to push the commited code to git repo
 
-=====================
 Maven
 =====================
 What is maven?
