@@ -29,7 +29,8 @@ The aim of interviewing for devops is to assess a candidates knowledge on the fo
 * some kind of VNET 
 * some kind of load balancer 
 * potentially other things such as azure frontdoor, application gateway, api management)
-* Networking
+
+**Networking**
 
 2. Ask the candidate to describe what networking considerations they would make when provisioning the networking infrastructure for this particular solution.
 
