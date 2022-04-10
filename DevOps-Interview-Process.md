@@ -17,7 +17,7 @@ The aim of interviewing for devops is to assess a candidates knowledge on the fo
 1.Ask the candidate to use a charting tool to describe the infrastructure that would be provided for the following:
 
 * Geo redundant kubernetes cluster for hosting web applications over https
-* Here we are looking to see :
+Here we are looking to see :
 * which components the candidate chooses
 * Talk through what they have chosen and why,
 * how they would configure it
