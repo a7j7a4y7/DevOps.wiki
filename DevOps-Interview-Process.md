@@ -15,7 +15,7 @@ The aim of interviewing for devops is to assess a candidates knowledge on the fo
 **Cloud Architecture**
 
 1.Ask the candidate to use a charting tool to describe the infrastructure that would be provided for the following:
-Here we are looking to see :
+
 * Geo redundant kubernetes cluster for hosting web applications over https
 * which components the candidate chooses
 * Talk through what they have chosen and why,
