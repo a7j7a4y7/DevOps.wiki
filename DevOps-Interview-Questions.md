@@ -8,9 +8,9 @@ Why you choose DevOps?
 Mention the key aspects or principle behind DevOps?
 List out some of the popular tools for DevOps?
 
-===============
 LINUX
 ===============
+
 What is Linux?
 Name the person who developed Linux.
 What is BASH?
