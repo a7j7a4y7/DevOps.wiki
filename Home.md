@@ -40,12 +40,12 @@ For self learning and gain confidence I need to clear standard certification : C
 **Skill 8:** Master Distributed Computing
 Knowing how distributed computing works and understanding the concept of Microservices/APIs are both significant advantages for an SRE/DevOps. You’ll be handling large, distributed systems, so having some experience with these topics can really help you get ahead in this career.
 
-Skill 9: Public cloud knowledge
+**Skill 9:** Public cloud knowledge
 To design and develop automation to support continuous delivery and continuous integration processes
 
 For self learning and to gain confidence I need to clear standard certification : AWS (sysops/SA/Devops)| Azure (az-104/az-400) | GCP 
 
-**Skill 9:** Improve Your Communication
+**Skill 10:** Improve Your Communication
 As an SRE/DevOps, you’ll often be on call with the chief executive officer, chief technical officer, or with your manager, depending on the size of your company. You’ll need to report critical incidents that affect applications. Even when you aren’t on call, you’ll be working with software engineers and others. In all these situations, having effective, well-developed communication skills makes life much easier. For example, you can make sure there are no miscommunications while reporting incidents.
 
 Keep one thing in mind: You don’t need to master every single aspect of every area. Knowing a little about many topics will be fine, as long as you are eager to learn.
