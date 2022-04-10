@@ -1,7 +1,8 @@
 ###AWS Certified DevOps Engineer – Professional exam (DOP-C01)
+
 Validates the ability to automate the testing and deployment of AWS infrastructure and applications.
 
-Who should take this exam?
+##Who should take this exam?
 
 AWS Certified DevOps Engineer – Professional is intended for individuals with two or more years of experience provisioning, operating, and managing AWS environments. Before you take this exam, we recommend you have:
 
