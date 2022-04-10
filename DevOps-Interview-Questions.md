@@ -76,70 +76,66 @@ What is maven?
 Maven Build phases?
 Maven Commands?
 
-=====================
 Jenkins:
 =====================
-What is CI and CD flow of your project?
-your jenkis job should run once the developer commits the code in git ,how to do it ?
-what are the plugins you are used in your project?
-how to integrate Nexus/Jfrog with jenkins?
-Difference between Continous Delivery & Deployment?
+* What is CI and CD flow of your project?
+* your jenkis job should run once the developer commits the code in git ,how to do it ?
+* what are the plugins you are used in your project?
+* how to integrate Nexus/Jfrog with jenkins?
+* Difference between Continous Delivery & Deployment?
 
-=====================
 ANSIBLE
 =====================
-What is Ansible?
-What is Configuration Management?
-Name some Ansible Modules With their Usage?
-What is Change Management?
-What is Playbook?
-What is Role?
-What is Inventory File?
-AdHoc Commands
+* What is Ansible?
+* What is Configuration Management?
+* Name some Ansible Modules With their Usage?
+* What is Change Management?
+* What is Playbook?
+* What is Role?
+* What is Inventory File?
+* AdHoc Commands
 
+DOCKER
 ======================
-DOCKER :
-======================
-difference between add and copy ?
-difference between CMD and entry point ?
-what is docker file ?
-how to check how many containers are running ?
-difference between  overlay network and host network ?
-what is port forwarding in docker what is the use of it ? 
-how to login/enter to a container? 
-Command to Build Dockerfile to image?
-Docker Commands?
+* difference between add and copy ?
+* difference between CMD and entry point ?
+* what is docker file ?
+* how to check how many containers are running ?
+* difference between  overlay network and host network ?
+* what is port forwarding in docker what is the use of it ? 
+* how to login/enter to a container? 
+* Command to Build Dockerfile to image?
+* Docker Commands?
 
+Kubernetes
 =====================
-Kubernetes :
-=====================
-what is kubectl?
-what is API server?
-what is ETCD?
-what is Controller-manager?
-what is Kube-Scheduler?
-what is kube-proxy?
-what is Pod?
-what is Node?
-What is Service?
-What is Namespace?
-What is Secret?
-What is Kops?
-What are KubernetesObjects?
-how to check how many pods are running
-what is ingress
-difference between secret and configmap
-how to access other pods in a cluster
-what is a pod
-how you will make sure that the database should start first and then application
-Types of storage class used in your project
-describe kubernetes architecture
-2 containers are running inside a pod if one container goes down then will it affect other running container
-Update the password in secret without restarting the pod or deployment ,is it possible ?
-how to rollback the deployment?
-pod is in pending state ,what are the possible reasons?
-how you will make sure that in rolling update strategy 2 pods are always available?
-why you are using 3 master node in production?
-how you will make sure that pod should be running on a specific node?
-how to get the ip of a pod ?
-how you are monitoring the kubernetes cluster and the containers
+* what is kubectl?
+* what is API server?
+* what is ETCD?
+* what is Controller-manager?
+* what is Kube-Scheduler?
+* what is kube-proxy?
+* what is Pod?
+* what is Node?
+* What is Service?
+* What is Namespace?
+* What is Secret?
+* What is Kops?
+* What are KubernetesObjects?
+* how to check how many pods are running
+* what is ingress
+* difference between secret and configmap
+* how to access other pods in a cluster
+* what is a pod
+* how you will make sure that the database should start first and then application
+* Types of storage class used in your project
+* describe kubernetes architecture
+* 2 containers are running inside a pod if one container goes down then will it affect other running container
+* Update the password in secret without restarting the pod or deployment ,is it possible ?
+* how to rollback the deployment?
+* pod is in pending state ,what are the possible reasons?
+* how you will make sure that in rolling update strategy 2 pods are always available?
+* why you are using 3 master node in production?
+* how you will make sure that pod should be running on a specific node?
+* how to get the ip of a pod ?
+* how you are monitoring the kubernetes cluster and the containers
