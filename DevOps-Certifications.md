@@ -270,3 +270,35 @@ Skills measured
 - Define and implement continuous integration (20-25%)
 - Define and implement a continuous delivery and release management strategy (10-15%)
 
+### Professional Cloud DevOps Engineer
+
+A Professional Cloud DevOps Engineer is responsible for efficient development operations that can balance service reliability and delivery speed. They are skilled at using Google Cloud to build software delivery pipelines, deploy and monitor services, and manage and learn from incidents.
+
+The Professional Cloud DevOps Engineer exam assesses your ability to:
+- Apply site reliability engineering principles to a service
+- Optimize service performance
+- Implement service monitoring strategies
+- Build and implement CI/CD pipelines for a service
+- Manage service incidents
+
+About this certification exam
+
+- Length: Two hours
+- Registration fee: $200 (plus tax where applicable)
+- Languages: English
+- Exam format: Multiple choice and multiple select
+
+Exam Delivery Method:
+
+a. Take the online-proctored exam from a remote location
+b. Take the onsite-proctored exam at a testing center
+
+Prerequisites: None
+
+Recommended experience: 
+
+3+ years of industry experience including 1+ years managing solutions on Google Cloud.
+
+Certification Renewal / Recertification: 
+
+Candidates must recertify in order to maintain their certification status. Unless explicitly stated in the detailed exam descriptions, all Google Cloud certifications are valid for two years from the date of certification. Recertification is accomplished by retaking the exam during the recertification eligibility time period and achieving a passing score. You may attempt recertification starting 60 days prior to your certification expiration date. 
