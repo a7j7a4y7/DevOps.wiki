@@ -40,7 +40,8 @@ Here we are looking to see
 * Are they thinking about on prem connectivity
 * do they have knowledge of route tables and their purpose
 * What networking infrastructure are they familiar with and how in depth is their knowledge on this infrastructure (Load Balancing, WAFs, NSGs, CDN Providers etc)
-* Kubernetes
+
+**Kubernetes**
 
 3. next we would want to drill down on how the candidate would configure the implementation of kubernetes that they have choose 
 
@@ -49,7 +50,8 @@ Here we are looking to see
 * What networking they would use (kubenet azure CNI etc)
 * What policies they would apply on a cluster and how they would apply these
 * Any other security controls they would use 
-* Infrastructure Provisioning
+
+**Infrastructure Provisioning**
 
 4. Next we would want to see how they would provision the infra
 We are expecting them to suggest using something like terraform, arm, bicep, cloud formation or any other infrastructure provisioning tool
@@ -61,7 +63,8 @@ then we want to understand
 * how they would configure a pipeline for it.
 * what they would use on the pipeline to automate it 
 * what things they would consider about structuring their repositories and pipelines
-* Application Deployment
+
+**Application Deployment**
 
 5. next we want to understand how they would go about deploying applications to the infra structure they have provisioned
 we are expecting the suggestion of tools such as kubectl, helm or other manifest based deployment method
@@ -71,7 +74,8 @@ we want to understand:
 * what tools they would use and why 
 * what other tools they could use and why they didn't choose to use them
 
-General Exploration
+**General Exploration**
+
 The purpose of this section is to get a better overall feel for the candidates wider knowledge and is aimed around exploring what the candidate has worked on recently.
 
 6. Ask the candidate what is something they have worked on recently 
