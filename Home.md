@@ -1,4 +1,5 @@
-**Welcome to the AJ's SRE + DevOps journey!**
+### **Welcome to the AJ's SRE + DevOps journey!**
+
 Well, everyone’s path is a little different. But there are some common things that just about all successful SRE/DevOps need to know.
 
 Key focused learning areas:
