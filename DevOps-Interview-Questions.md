@@ -1,12 +1,12 @@
-# DevOps
-# ===============
+DevOps
+===============
 
-what is DevOps?
-What is CICD?
-why do we need DevOps?
-Why you choose DevOps?
-Mention the key aspects or principle behind DevOps?
-List out some of the popular tools for DevOps?
+* what is DevOps?
+* What is CICD?
+* why do we need DevOps?
+* Why you choose DevOps?
+* Mention the key aspects or principle behind DevOps?
+* List out some of the popular tools for DevOps?
 
 LINUX
 ===============
