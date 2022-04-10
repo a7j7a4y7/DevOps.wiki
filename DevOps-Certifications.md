@@ -1,4 +1,5 @@
 AWS Certified DevOps Engineer – Professional 
+
 validates the ability to automate the testing and deployment of AWS infrastructure and applications.
 
 Who should take this exam?
