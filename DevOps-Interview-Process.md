@@ -1,31 +1,33 @@
 The aim of interviewing for devops is to assess a candidates knowledge on the following topics:
-Cloud Platform (Azure/AWS) 
-Cloud Platform Architecture
-Infrastructure provisioning
-CI/CD Technologies (Jenkins, Azure DevOps, Github Actions)
-Application and infrastructure pipelines
-Best practises
-Ability to assess pros and cons of a given technology and advise on which one best suits a particular use case
-Automation
-We are looking for a candidate to demonstrate in depth knowledge of the technologies that we use at Tesco or similar technologies that have similar concepts.
+
+* Cloud Platform (Azure/AWS) 
+* Cloud Platform Architecture
+* Infrastructure provisioning
+* CI/CD Technologies (Jenkins, Azure DevOps, Github Actions)
+* Application and infrastructure pipelines
+* Best practises
+* Ability to assess pros and cons of a given technology and advise on which one best suits a particular use case
+* Automation
+* Candidate to demonstrate in depth knowledge of the related technologies or similar technologies that have similar concepts.
 
 Interview Structure:
-Cloud Architecture
-Ask the candidate to use a charting tool to describe the infrastructure that would be provided for the following:
-Geo redundant kubernetes cluster for hosting web applications over https
-Here we are looking to see :
-which components the candidate chooses
-Talk through what they have chosen and why,
-how they would configure it
-what things they take into consideration when configuring it this way
-what alternatives are available and
-what are the pros and cons of those alternatives
-We would expect that the candidate would suggest the following infrastructure or similar:
-AKS or AWS equivalent (or pure kubernetes)
-some kind of VNET 
-some kind of load balancer 
-potentially other things such as azure frontdoor, application gateway, api management)
-Networking
+
+**Cloud Architecture**
+* Ask the candidate to use a charting tool to describe the infrastructure that would be provided for the following:
+* Geo redundant kubernetes cluster for hosting web applications over https
+* Here we are looking to see :
+* which components the candidate chooses
+* Talk through what they have chosen and why,
+* how they would configure it
+* what things they take into consideration when configuring it this way
+* what alternatives are available and
+* what are the pros and cons of those alternatives
+* We would expect that the candidate would suggest the following infrastructure or similar:
+* AKS or AWS equivalent (or pure kubernetes)
+* some kind of VNET 
+* some kind of load balancer 
+* potentially other things such as azure frontdoor, application gateway, api management)
+* Networking
 2. Ask the candidate to describe what networking considerations they would make when provisioning the networking infrastructure for this particular solution.
 Here we are looking to see
 Would they use a VNET
